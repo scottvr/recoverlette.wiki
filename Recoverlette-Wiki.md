@@ -1,9 +1,14 @@
 # The Why and Wherefore
 
 ### TLDR
-Taking my hands off the keyboard to control a pointer device is disruptive. I'm old and tend do think like 
-```sed -e ... | mailx ...``` 
-rather than 
+Taking my hands off the keyboard to control a pointer device is disruptive. I'm old and when I need to context switch and make minor changes to an existing document and then get back to the tortuous "enter everything again in this html form even though you just attached your resume and we claimed we would parse and import it" application process, my mind first thinks something like:
+
+```
+sed -e ... | mailx ...
+``` 
+
+rather than something like:
+
 - open a browser tab
 - get out the 2FA 
 - click a whole lot 
@@ -11,7 +16,7 @@ rather than
 - edit text
 - export to PDF
 - export to local file, download it, upload it, ... 
-```
+
 and so forth. When I finally thought I was just going to have to accept that process while job hunting and was just about to submit, I instead "woke up and chose violence" - well, in a manner of speaking.
 
 ### The long rant
