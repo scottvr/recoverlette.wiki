@@ -1,7 +1,18 @@
 # The Why and Wherefore
 
 ### TLDR
-Taking my hands off the keyboard to control a pointer device is disruptive. I'm old and tend do think initially things like "sed -e and pipe it to mailx" rather than "open a browser tab, get out the 2FA, click a whole lot, rage at the unnecessary cloud storage and web application for editing text, edit text, export to PDF, export to lcoal file, download it, upload it, ..." and so forth. When I finally thought I was just going to have to accept that process while job hunting and was just about to submit, I instead "woke up and chose violence" - well, in a manner of speaking.
+Taking my hands off the keyboard to control a pointer device is disruptive. I'm old and tend do think like 
+```sed -e ... | mailx ...``` 
+rather than 
+- open a browser tab
+- get out the 2FA 
+- click a whole lot 
+- rage at the unnecessary cloud storage and web application for editing text
+- edit text
+- export to PDF
+- export to local file, download it, upload it, ... 
+```
+and so forth. When I finally thought I was just going to have to accept that process while job hunting and was just about to submit, I instead "woke up and chose violence" - well, in a manner of speaking.
 
 ### The long rant
 Microsoft (and every other software vendor, of course, but our tool requires attention to how Microsoft is doing things, so they get called out) has been slowly and steadily forcing users into the Cloud (specifically, their Cloud - that is, Azure) by making it increasingly difficult with every minor Office update to manage your own files on your local disk, making it so uncomfortable to do what is necessary to avoid using OneDrive, to try to keep control and ownership of your own data, to set your own privacy policy, or generally just edit and save text in a ubiquitous file format using your own naming schemes and opting for whatever revision control or file management scheme you prefer, that fatigue from it all will (they hope) wear you down to a point of surrender. 
